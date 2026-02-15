@@ -1,0 +1,35 @@
+name: time_fixer
+description: Time Fixer (时光修复师) Flutter app skeleton.
+publish_to: "none"
+
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+  go_router: ^16.0.0
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  path_provider: ^2.1.5
+  gap: ^3.0.1
+  flutter_hooks: ^0.21.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  riverpod_generator: ^2.4.0
+  freezed: ^2.4.7
+  json_serializable: ^6.7.1
+  isar_generator: ^3.1.0+1
+
+flutter:
+  uses-material-design: true
